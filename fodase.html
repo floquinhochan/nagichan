@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Dedos do Meio Animados</title>
+<style>
+  body, html {
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 120px;
+    user-select: none;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    display: flex;
+    gap: 20px;
+  }
+
+  .finger {
+    cursor: pointer;
+    animation: sway 2s infinite ease-in-out;
+    transform-origin: bottom center;
+  }
+
+  /* Cada dedo começa a animação com delay diferente para o efeito onda */
+  .finger:nth-child(1) {
+    animation-delay: 0s;
+  }
+  .finger:nth-child(2) {
+    animation-delay: 0.3s;
+  }
+  .finger:nth-child(3) {
+    animation-delay: 0.6s;
+  }
+  .finger:nth-child(4) {
+    animation-delay: 0.9s;
+  }
+  .finger:nth-child(5) {
+    animation-delay: 1.2s;
+  }
+
+  /* Animação de balanço */
+  @keyframes sway {
+    0%, 100% {
+      transform: rotate(0deg);
+    }
+    25% {
+      transform: rotate(10deg);
+    }
+    50% {
+      transform: rotate(0deg);
+    }
+    75% {
+      transform: rotate(-10deg);
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="finger" title="Dedo do meio">🖕</div>
+    <div class="finger" title="Dedo do meio">🖕</div>
+    <div class="finger" title="Dedo do meio">🖕</div>
+    <div class="finger" title="Dedo do meio">🖕</div>
+    <div class="finger" title="Dedo do meio">🖕</div>
+  </div>
+</body>
+</html>
